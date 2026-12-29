@@ -1,0 +1,6 @@
+{
+  "name": "METROLINE",
+  "description": "A modern graphic-design 3D city bus transit game built with Three.js.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
